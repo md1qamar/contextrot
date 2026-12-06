@@ -1,0 +1,49 @@
+{
+  "name": "contextrot",
+  "version": "0.1.0",
+  "description": "Zero-LLM AGENTS.md, CLAUDE.md, GEMINI.md, and .cursor/rules rot detector, AST/script grounder, deterministic-lock advisor (D < N*C), cross-harness compiler, and compaction anchor generator.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "contextrot": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js"
+  },
+  "keywords": [
+    "agents-md",
+    "claude-md",
+    "cursor-rules",
+    "context-rot",
+    "ai-agents",
+    "agent-skills",
+    "static-analysis",
+    "ast",
+    "deterministic-locks",
+    "compaction",
+    "sarif",
+    "cli",
+    "typescript"
+  ],
+  "author": "md1qamar",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "typescript": "^5.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2"
+  }
+}

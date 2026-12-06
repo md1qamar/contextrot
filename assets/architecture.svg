@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="contextrot verification and compilation architecture">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 18px ui-sans-serif, system-ui, sans-serif; fill: #f8fafc; }
+      .sub { font: 400 12px ui-sans-serif, system-ui, sans-serif; fill: #94a3b8; }
+      .box-title { font: 700 13px ui-sans-serif, system-ui, sans-serif; fill: #e2e8f0; }
+      .box-item { font: 400 11px ui-monospace, SFMono-Regular, monospace; fill: #93c5fd; }
+      .tag { font: 700 10px ui-monospace, SFMono-Regular, monospace; fill: #0b1120; }
+    </style>
+  </defs>
+  <rect width="960" height="320" rx="14" fill="url(#bg)"/>
+  <rect x="20" y="18" width="920" height="4" rx="2" fill="url(#accent)"/>
+  <text x="28" y="48" class="title">contextrot — Zero-LLM Grounding, Lock Economics &amp; Compaction Pipeline</text>
+  <text x="28" y="68" class="sub">100% deterministic TypeScript AST + filesystem + config verification (zero paid APIs)</text>
+
+  <!-- Stage 1 -->
+  <rect x="28" y="92" width="205" height="196" rx="10" fill="#172033" stroke="#334155"/>
+  <rect x="42" y="106" width="66" height="18" rx="4" fill="#38bdf8"/>
+  <text x="49" y="119" class="tag">1. PARSE</text>
+  <text x="42" y="142" class="box-title">Multi-Harness Context</text>
+  <text x="42" y="166" class="box-item">AGENTS.md / override</text>
+  <text x="42" y="186" class="box-item">CLAUDE.md / .claude/</text>
+  <text x="42" y="206" class="box-item">GEMINI.md / .cursor/*.mdc</text>
+  <text x="42" y="226" class="box-item">copilot-instructions.md</text>
+  <text x="42" y="252" class="sub">YAML frontmatter, globs,</text>
+  <text x="42" y="268" class="sub">links, scripts &amp; directives</text>
+
+  <!-- Arrow 1 -->
+  <path d="M235 190 L262 190" stroke="#38bdf8" stroke-width="2" fill="none"/>
+  <polygon points="260,185 268,190 260,195" fill="#38bdf8"/>
+
+  <!-- Stage 2 -->
+  <rect x="270" y="92" width="215" height="196" rx="10" fill="#172033" stroke="#334155"/>
+  <rect x="284" y="106" width="76" height="18" rx="4" fill="#a78bfa"/>
+  <text x="291" y="119" class="tag">2. GROUND</text>
+  <text x="284" y="142" class="box-title">Live Codebase Index</text>
+  <text x="284" y="166" class="box-item">TS Compiler AST symbols</text>
+  <text x="284" y="186" class="box-item">Python defs &amp; classes</text>
+  <text x="284" y="206" class="box-item">Lockfiles &amp; pkg scripts</text>
+  <text x="284" y="226" class="box-item">.env.example + process.env</text>
+  <text x="284" y="252" class="sub">tsconfig, eslint, biome,</text>
+  <text x="284" y="268" class="sub">husky &amp; Claude hooks</text>
+
+  <!-- Arrow 2 -->
+  <path d="M487 190 L514 190" stroke="#a78bfa" stroke-width="2" fill="none"/>
+  <polygon points="512,185 520,190 512,195" fill="#a78bfa"/>
+
+  <!-- Stage 3 -->
+  <rect x="522" y="92" width="200" height="196" rx="10" fill="#172033" stroke="#334155"/>
+  <rect x="536" y="106" width="74" height="18" rx="4" fill="#f59e0b"/>
+  <text x="543" y="119" class="tag">3. AUDIT</text>
+  <text x="536" y="142" class="box-title">Rot &amp; D &lt; N*p*C</text>
+  <text x="536" y="166" class="box-item">CR-PATH / CR-CMD / CR-PM</text>
+  <text x="536" y="186" class="box-item">CR-SYM / CR-ENV / CR-GLOB</text>
+  <text x="536" y="206" class="box-item">CR-CONFLICT / CR-BUDGET</text>
+  <text x="536" y="226" class="box-item">CR-LOCK-001 (9.87% miss)</text>
+  <text x="536" y="252" class="sub">Rot Score 0-100 + SARIF</text>
+  <text x="536" y="268" class="sub">+ HTML + Turn-2 Prune</text>
+
+  <!-- Arrow 3 -->
+  <path d="M724 190 L751 190" stroke="#f59e0b" stroke-width="2" fill="none"/>
+  <polygon points="749,185 757,190 749,195" fill="#f59e0b"/>
+
+  <!-- Stage 4 -->
+  <rect x="759" y="92" width="173" height="196" rx="10" fill="#172033" stroke="#334155"/>
+  <rect x="773" y="106" width="78" height="18" rx="4" fill="#10b981"/>
+  <text x="780" y="119" class="tag">4. REPAIR</text>
+  <text x="773" y="142" class="box-title">Sync &amp; Anchor</text>
+  <text x="773" y="166" class="box-item">contextrot fix</text>
+  <text x="773" y="186" class="box-item">contextrot prune</text>
+  <text x="773" y="206" class="box-item">contextrot compile</text>
+  <text x="773" y="226" class="box-item">contextrot anchor</text>
+  <text x="773" y="252" class="sub">&lt;260-token PreCompact</text>
+  <text x="773" y="268" class="sub">&amp; SessionStart hook</text>
+</svg>

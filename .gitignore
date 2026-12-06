@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-test/
+coverage/
+.contextrot/
+.env
+.env.*
+!.env.example
+*.log
+*.tgz
+.DS_Store
+Thumbs.db
